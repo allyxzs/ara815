@@ -1,0 +1,18 @@
+[package]
+name = "ara815"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 815 Apresentações — slides bonitos a partir de um roteiro cru, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara815"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara815"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
