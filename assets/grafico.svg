@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img">
+<rect width="820" height="460" fill="#191612"/>
+<text x="48" y="52" font-family="Georgia, serif" font-size="26" fill="#f4ecd9">Tempo de fala por slide · demo</text>
+<text x="48" y="80" font-family="monospace" font-size="13" fill="#b9ab8f">ARA 815 Apresentações — 5 slides · total 1:10 · 1 slide denso</text>
+<text x="48" y="133" font-family="monospace" font-size="13" fill="#f4ecd9">1. O problema</text>
+<rect x="48" y="142" width="404" height="18" fill="#e0a458"/>
+<text x="462" y="156" font-family="monospace" font-size="13" fill="#b9ab8f">0:14 · 11 palavras na tela · leve</text>
+<text x="48" y="197" font-family="monospace" font-size="13" fill="#f4ecd9">2. A regra da bandeja</text>
+<rect x="48" y="206" width="430" height="18" fill="#e0a458"/>
+<text x="488" y="220" font-family="monospace" font-size="13" fill="#b9ab8f">0:15 · 17 palavras na tela · leve</text>
+<text x="48" y="261" font-family="monospace" font-size="13" fill="#f4ecd9">3. Tudo que já tentamos e não funcionou</text>
+<rect x="48" y="270" width="378" height="18" fill="#c8432b"/>
+<text x="436" y="284" font-family="monospace" font-size="13" fill="#b9ab8f">0:13 · 109 palavras na tela · denso</text>
+<text x="48" y="325" font-family="monospace" font-size="13" fill="#f4ecd9">4. Tempo de fala</text>
+<rect x="48" y="334" width="417" height="18" fill="#e0a458"/>
+<text x="475" y="348" font-family="monospace" font-size="13" fill="#b9ab8f">0:15 · 12 palavras na tela · leve</text>
+<text x="48" y="389" font-family="monospace" font-size="13" fill="#f4ecd9">5. Fechamento</text>
+<rect x="48" y="398" width="339" height="18" fill="#e0a458"/>
+<text x="397" y="412" font-family="monospace" font-size="13" fill="#b9ab8f">0:12 · 8 palavras na tela · leve</text>
+</svg>
