@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Compilar release e conferir o gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara815
+          ./bin/ara815 demo
+          ./bin/ara815 gerar exemplo/roteiro.md /tmp/apresentacao-815.html
+          ./bin/ara815 analisar exemplo/roteiro.md
+          ./bin/ara815 notas exemplo/roteiro.md /tmp/notas-815.md
+          ./bin/ara815 grafico /tmp/grafico-815.svg
+          diff assets/grafico.svg /tmp/grafico-815.svg
